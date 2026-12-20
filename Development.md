@@ -48,7 +48,7 @@ so their tests need Docker; they are built and tested in `examples/` with its ow
 
 GitHub Actions:
 
-*   `ci.yml` - on pushes and pull requests to `main` and `release/**` branches, weekly and manually: Gradle on Java 17,
+*   `ci.yml` - on pushes and pull requests to `main` and `release/**` branches and manually: Gradle on Java 17,
     21 and 25 (compilation always uses the JDK 25 toolchain, tests run on the Java Gradle runs on). Pushes run only when
     code, build files or the changelog change. Pull requests of Dependabot are approved and set to auto-merge (squash)
     once the build passes.
