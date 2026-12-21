@@ -58,6 +58,11 @@ replace it:
 *   `SenmlJsonMapperBuilderCustomizer`, `SenmlCborMapperBuilderCustomizer`;
 *   `SenmlGsonBuilderCustomizer`.
 
+The Jackson customizers also register `SenmlViolationMixIn`, so a `SenmlViolation` is written and read as
+`{"recordIndex":0,"reason":"..."}`. `SenmlViolationException.getViolations()` can be put in a response body as is, e.g.
+in a `ProblemDetail` property. For another mapper, register it with
+`addMixIn(SenmlViolation.class, SenmlViolationMixIn.class)`.
+
 Boot's Jackson 2 support is deprecated for removal, so it is not autoconfigured. To use Jackson 2 with it, register
 the SenML modules yourself in a `Jackson2ObjectMapperBuilderCustomizer`.
 
