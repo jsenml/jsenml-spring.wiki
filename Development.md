@@ -18,8 +18,8 @@ the repositories in `settings.gradle.kts`.
 
 ## Project layout
 
-*   `jsenml-spring-boot-autoconfigure` - the autoconfiguration, and `jsenml-spring-boot-starter` - the starter, the two
-    published modules.
+*   `jsenml-spring-boot-autoconfigure` - the autoconfiguration, `jsenml-spring-boot-starter` - the starter and
+    `jsenml-spring-boot-bom` - the BOM, the published modules.
 *   `examples/` - a separate Gradle build of runnable Kotlin applications, not published, see
     [Examples](./Examples).
 *   `build-logic/` - convention plugins shared by the modules: Java setup, ErrorProne with NullAway, Kover, publishing.
